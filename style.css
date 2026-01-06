@@ -1,0 +1,84 @@
+body {
+    background: #1c1c1c;
+    color: white;
+font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+ img{
+    border-radius: 50%;
+ }
+  .navbar {
+  position: fixed;
+  top:0px;
+  right: 0;
+  width: 180px;
+  height: 100vh;
+  background-color:black;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  list-style-type: none;
+  padding: 20px;
+  box-sizing: border-box;
+  
+}
+.navbar li {
+  margin: 15px 0;
+}
+.navbar li a {
+  text-decoration: none;
+  color: white;
+}
+
+.navbar li a:hover {
+  color:#00ffd5
+}
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+.logo .F {
+    color: #00ffd5;
+}
+
+.logo p {
+    font-size: 12px;
+    color: gray;
+}
+#home{
+   text-align: center;
+}
+ 
+  html {
+    scroll-behavior: smooth;
+}
+ .section {
+    min-height: 100vh;
+    padding: 60px 0;
+}
+h2{
+  color: #00ffd5;
+}
+a{
+  text-decoration: none;
+}
+a:hover{
+  color: aqua;
+}
+a:active{
+  color: crimson;
+}
+p{
+  color: grey;
+}
+pre{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+h1{
+animation:style 3s ease-in 1s infinite reverse;
+}
+@keyframes style{
+  from{ color: white;}
+  to{
+    color: #00ffd5;
+  }
+}
